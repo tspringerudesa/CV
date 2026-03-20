@@ -1,0 +1,105 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{ragged2e}
+
+\geometry{
+  top=0.72in,
+  bottom=0.65in,
+  left=0.70in,
+  right=0.70in
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+\setlist[itemize]{leftmargin=1.2em, itemsep=0.1em, topsep=0.2em, parsep=0em}
+\renewcommand{\arraystretch}{1.0}
+\urlstyle{same}
+\emergencystretch=2em
+
+\newcommand{\sectionrule}[1]{%
+  \vspace{0.85em}%
+  {\large\scshape #1}\par
+  \vspace{0.15em}%
+  \hrule
+  \vspace{0.35em}%
+}
+
+\newcommand{\datedentry}[4]{%
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r}
+    \textbf{#1} & #2 \\
+    #3 & #4 \\
+  \end{tabular*}\par
+}
+
+\newcommand{\roleentry}[4]{%
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r}
+    \textbf{#1} & #2 \\
+    #3 & #4 \\
+  \end{tabular*}\par
+}
+
+\begin{document}
+
+\begin{center}
+  {\fontsize{24}{28}\selectfont Teodoro Springer Urbieta\par}
+  \vspace{0.25em}
+  {\itshape Economics B.A. \textperiodcentered{} Data Analysis, Econometrics \& ML\par}
+  \vspace{0.35em}
+  Buenos Aires, Argentina \,|\, \href{mailto:tspringerurbieta@udesa.edu.ar}{tspringerurbieta@udesa.edu.ar} \,|\, +54 9 11 6131-2108\par
+  \vspace{0.35em}
+  \href{https://github.com/tspringerudesa}{GitHub} \,|\, \href{https://www.linkedin.com/in/teodoro-springer-urbieta-8302031a2/}{LinkedIn}
+\end{center}
+
+\sectionrule{Summary}
+Economics B.A. candidate. I translate economic questions into reproducible Python, Stata, and SQL pipelines, leveraging Teradata and AWS Workflows (Athena, SageMaker) to build KPI-driven analytics and predictive/forecasting models on large, diverse datasets (transactional, satellite, survey, macroeconomic and financial). My work combines predictive and causal methods while delivering clear visualizations. Comfortable replicating academic findings and collaborating in cross-functional teams, I work with Python, Excel, Stata, SQL, PySpark, and EViews. Fluent in Spanish and English, and a dual Argentine/Austrian citizen. My thesis compares econometrics, machine learning, and generative AI methods to forecast key economic time series.
+
+\sectionrule{Education}
+\datedentry{Bachelor of Arts \,|\, \textit{Economics}}{2025}{Universidad de San Andr\'es}{Buenos Aires, Argentina}
+\vspace{0.35em}
+\datedentry{High school diploma}{2018}{St. John's School}{Buenos Aires, Argentina}
+
+\sectionrule{Work Experience}
+\roleentry{Data Scientist - Data \& Reporting}{2025 -- Present}{BBVA}{Buenos Aires, Argentina}
+\begin{itemize}
+  \item Built KPI-driven analytics and predictive/forecasting models on large transactional and macroeconomic/financial datasets. Developed SQL pipelines in AWS Athena and Teradata, used PySpark for scalable data preparation, and trained/validated models in AWS SageMaker; communicated results through concise KPIs and visualizations.
+\end{itemize}
+
+\roleentry{Consultant - Data Science Team}{2025 -- Present}{Management Solutions}{Buenos Aires, Argentina}
+\begin{itemize}
+  \item Employed by MS and embedded full-time at BBVA as a data scientist. Participated in MS's professional development program, completing courses in business, finance, and technology.
+\end{itemize}
+
+\roleentry{Assistant - Sports Department}{2022 -- 2025}{Universidad de San Andr\'es}{Buenos Aires, Argentina}
+\begin{itemize}
+  \item Coordinated logistics and prepared spreadsheets for campus tournaments concerning several sports.
+\end{itemize}
+
+\sectionrule{Skills}
+\textbf{Data analysis with Python:} pandas, NumPy, scikit-learn, TensorFlow, Keras, PySpark, PyTorch, matplotlib.\par
+\textbf{Cloud \& databases:} SQL (KPI design, joins, window functions), AWS Athena, Sagemaker, Teradata; large transactional tables.\par
+\textbf{Causal inference with Stata:} IV, RDD, DiD, clustering, synthetic control, fixed-effects, statistical tests, matching.\par
+\textbf{Time-series analysis and forecasting with Stata, EViews and Python:} VAR, VEC, GARCH, ARIMA, IRFs, ML, Neural networks.\par
+\textbf{Financial project valuation and statistical analysis using Excel.}
+
+\newpage
+
+\sectionrule{Projects and Research}
+\textbf{EPH (Household Survey):} Recoded 100+ variables across 2004--2024 waves and performed data analysis using a diverse set of parametric and non-parametric techniques such as histograms, kernels, clustering, KNN, principal components, discriminant analysis, regularization, bootstrap, classification and regression trees.\par
+\vspace{0.45em}
+\textbf{Applied economics and causal inference:} A course where causality matters the most. I learned about multiple hypothesis testing, sources of biases and inaccuracies, instrumental variables, fixed effects, difference-in-differences, cluster robust inference, synthetic controls, power calculations, regression discontinuity and matching.\par
+\vspace{0.45em}
+Other projects available at my GitHub: forecasting econometrics; neural networks; satellite data.
+
+\sectionrule{Additional}
+\datedentry{IB English B, High Level}{2018}{International Baccalaureate}{}
+
+\end{document}
